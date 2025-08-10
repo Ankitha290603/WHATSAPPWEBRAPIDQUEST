@@ -1,0 +1,14 @@
+/* basic styles (if using tailwind, keep tailwind directives instead) */
+html, body, #root { height: 100%; margin: 0; font-family: Inter, Arial, sans-serif; }
+.app { display: flex; height: 100vh; background: #f3f4f6; }
+.sidebar { width: 320px; background: #fff; border-right: 1px solid #e5e7eb; overflow-y: auto; }
+.chatWindow { flex: 1; display: flex; flex-direction: column; }
+.chatHeader { padding: 12px 16px; border-bottom: 1px solid #e5e7eb; }
+.messages { flex: 1; padding: 16px; overflow-y: auto; }
+.message { max-width: 70%; margin-bottom: 10px; padding: 8px 12px; border-radius: 12px; display: inline-block; }
+.message.you { background: #dcfce7; align-self: flex-end; }
+.message.other { background: #fff; align-self: flex-start; }
+.inputBar { padding: 12px; border-top: 1px solid #e5e7eb; display:flex; gap:8px; background:#fff; }
+input[type="text"]{ flex:1; padding:10px; border-radius:8px; border:1px solid #d1d5db; }
+button{ padding:8px 12px; background:#10b981; color:white; border:none; border-radius:8px; cursor:pointer; }
+
